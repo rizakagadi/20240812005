@@ -1,0 +1,4 @@
+Sample data
+This is my CAD Lab 1 practical.
+This file is created to demonstrate Git branching and commits.
+Riza Kagadi 20240812005
